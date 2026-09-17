@@ -1,0 +1,56 @@
+body {
+    background: #0E1014;
+    font-family: 'Unbonded', sans-serif;
+}
+
+
+.txt1 {
+    font-family: "Unbounded", sans-serif;
+    display: grid;
+    grid-template-columns: auto;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 600;
+    font-style: bold;
+    line-height: 10%;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 1px;
+}
+
+.txt1-2 {
+    color: whitesmoke;
+}
+
+.txt1-3 {
+    color: #9747FF;
+}
+
+.txt1-4 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color: whitesmoke;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: 1px;
+    font-style: normal;
+
+}
+
+
+.bt1 {
+    font-family: "Unbounded", sans-serif;
+    font-optical-sizing: auto;
+    background-color: #9747FF;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    width: fit-content;
+
+}
+
+.bt1 a {
+    color: whitesmoke;
+    text-decoration: none;
+}
